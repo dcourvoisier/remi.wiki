@@ -7,7 +7,7 @@ The solution to the general differencial equation will be:
 And the Green function coded in damping is the following:
 \deqn{G(t) =\frac{1}{1 + \frac{1}{2 \tau}} exp(\frac{-t}{\tau})}   
 
-**# **Inputs
+**# **Inputs\n
 **Npoints** Number of time points in which the function will be evaluated. It should be an integer. 
 **dampingTime** Signal damping coefficient. It indicates the "speed" with which the exponential function decreases. It should be a signed integer (dampingTime>0).
 
