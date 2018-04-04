@@ -1,17 +1,23 @@
-**Category:** simulation, analysis
+**Category:** simulation, analysis.
+
+The model assumes that the signal to be studied is a solution to the first order linear differential equation with constant coefficients of the form: 
+
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522826965/render.png) (1)
 
 The Green function is the solution to the first order linear differential equation of the form: 
 
-\deqn{\frac{dG(t)}{dt} - \gamma G(t) = E(t)} 
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522827026/render.png) (2)
 
-in which the excitation term E(t) of the equation is replaced by a Dirac delta function \eqn{\delta(t)}. It is thus the answer of the system to a single excitation. 
-The solution to the general differencial equation will be:
+That is the general differential equation in which the excitation term E(t) has been replaced by a Dirac delta function 
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522826711/render.png). The Green function is thus the answer of the system to a single excitation. The solution has the form:
 
-\deqn{S(t) = \int {E(t')G(t-t')dt'}}
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522826838/render.png) (3)
 
-And the Green function coded in the _damping_ function is the following:
+And with this result, it is possible to calculate the solution to the general differencial equation as:
 
-\deqn{G(t) =\frac{1}{1 + \frac{1}{2 \tau}} exp(\frac{-t}{\tau})}   
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522826800/render.png) (4)
+
+  
 
 # Inputs
 
@@ -21,4 +27,4 @@ And the Green function coded in the _damping_ function is the following:
 
 # Outputs
 
-The output is a vector containing the function G(t) values in the number of points given in Npoints. The time vector is created internally assuming 1 unit steps but not returned.
+The output is a vector containing the function G(t) values as defined in (3) in the number of points given in Npoints. The time vector is created internally assuming 1 unit steps but not returned.
