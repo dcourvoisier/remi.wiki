@@ -11,7 +11,7 @@ Same parameters used as input for the _damping_ function (see _damping_ for more
 
 **dampingTime-** Signal damping coefficient. It indicates the "speed" with which the exponential function decreases. It should be a signed integer (dampingTime>0).
 
-Same parameters used as input for the _excitation_function3_ function (see _excitation_function3_for more details).
+Same parameters used as input for the _excitation_function_ function (see _excitation_function_for more details).
 
 **amplitude-** Is a scalar or a vector indicating the value of the excitation pulse. If it is a scalar, all the pulses will have the same amplitude. If it is a vector, its size must be the number of excitations, Nexc, as each pulse will have the amplitude found in the corresponding position of the amplitude vector.  
 
