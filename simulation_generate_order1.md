@@ -29,10 +29,6 @@ Addition of noise to the signal:
 
 **intraNoise-** It is the noise added in each individual signal. It also follows a normal distribution.
 
-Parameters to calculate the convolution of the Green function and the excitation:
-
-**convmethod-** Is a boolean that indicates the convolution method. If set to 0, the convolution will be done to the left, that is, picking the values of the excitation before it changes value. If set to 1, the convolution will be done to the right by using the basic library function "convolve" that uses the point to the right, that is, when the excitation has changed value. If parameter convmethod is not specified, it is set to 0 (convolution to the left).    
-
 # Outputs
 
 Returns a list containing the time values in which the derivative was calculated, the derivative values and the number of points use for the derivative calculation ("Embedding" column), which is constant.
