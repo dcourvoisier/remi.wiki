@@ -1,13 +1,28 @@
 Welcome to the remi wiki!
-In this wiki you will be able to navigate through the different functions presented in the file functions.R and learn about their purpose, inputs and outputs needed. The functions are briefly presented below by hierarchy (from the least important to the most important). More details on each function can be found in the different pages of this wiki, named after the name of the function.
+In this wiki you will be able to navigate through the different functions presented in the file _functions.R_ and learn about their purpose, inputs and outputs needed. The functions are briefly presented below by hierarchy (from the least important to the most important). More details on each function can be found in the different pages of this wiki, named after the name of the function.
 
-In the file there are three types of functions:
+# Introduction
+The analytical model  implemented in the code presented assumes that the signal to be studied is a solution to the first order linear differential equation with constant coefficients of the form:
+
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522826965/render.png) (1)
+
+The solution to this equation is:
+
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522828521/render.png) (2)
+
+In which G(t) is the Green function (see _damping_ function for more details) and E(t) is the excitation term.
+
+The model uses equation (2) to simulate data that is thus solution to equation (1) and then analyse this data through the calculation of derivates and a multilevel regression applied to (1) to find the coefficients for the signal and the excitation term. With this information the model recreates the signal. As noise can be added, the user can easily verify that the analysis function recreates the signal even if the level of noise is very high.
+
+The interest of the model is to be able to predict trends in real data sets (through its analysis function, see below) that might behave as a solution to equation (1). 
+
+According to this, in the file there are three types of functions:
 ### Auxiliary functions
 These functions are used by the simulation functions to generate data but they can also be used independently. They are for the most part of them, functions that carry out some mathematical operation with data. The auxiliary functions presented in the file are:
-* **damping:** calculates the decreasing exponential (with a certain amplitude) time series that corresponds to the Green solution for a first order linear differential equation ith constant coefficients, given a number of points and a damping time.
-* **convol2:** variant of R convolve function (stats package), calculates the convolution between two functions.
-* **excitation_function3:** generates the excitation signal given a number of points, the number of pulses to create, their amplitude and duration, distributed randonmly in time.
-* **calculate_gold2:** calculates the derivative of a group of data points by using the gold method, to reduce error.
+* **damping:** calculates the decreasing exponential (with a certain amplitude) time series that corresponds to the Green solution for equation (1), given a number of points and a damping time.
+* **convol2:** variant of R convolve function (stats package), calculates the convolution between two functions, according to (2).
+* **excitation_function3:** generates the excitation signal given a number of points, the number of pulses to create, their amplitude and duration, distributed randonmly in time (used for simulation puroses only).
+* **calculate_gold2:** calculates the derivative of a group of data points by using the gold method, to reduce error (used for analysis only).
 
 ### Simulation
 These are functions that allow the user to create data sets with certain characteristics. These can then be used by the analysis functions (described below) to verify how they fit "ideal" signals at a first step, before using them directly in real data sets. The simulation functions presented in the file are:
