@@ -15,7 +15,7 @@ That is the general differential equation in which the excitation term E(t) has 
 
 And with this result, it is possible to calculate the solution to the general differencial equation as:
 
-![equation](http://www.sciweavers.org/upload/Tex2Img_1522826800/render.png) (4)
+![equation](http://www.sciweavers.org/upload/Tex2Img_1522828521/render.png) (4)
 
   
 
