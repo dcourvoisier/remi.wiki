@@ -20,7 +20,7 @@ The function also provides the regression summary and statistical parameters abo
 
 Parameters for the calculation of derivatives:
 
-**EmbeddingNumber-** Is a positive integer containing the number of points to be used for the calculation of the derivatives.Its value by default is 2 as at least two points are needed for the calculation of the first derivative.
+**Embedding-** Is a positive integer containing the number of points to be used for the calculation of the derivatives.Its value by default is 2 as at least two points are needed for the calculation of the first derivative.
 
 Notation parameters (optional):
 
