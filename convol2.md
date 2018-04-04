@@ -1,4 +1,4 @@
-Category: simulation, analysis.
+**Category:** simulation, analysis.
 
 Convol2 returns a vector containing the convolution of two functions. In the file it is used to calculate the convolution of the Green solution and the excitation function in order to find the solution to the general linear first order differential equation.
 
