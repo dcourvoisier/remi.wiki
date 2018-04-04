@@ -1,3 +1,5 @@
+Category: simulation, analysis.
+
 Convol2 returns a vector containing the convolution of two functions. In the file it is used to calculate the convolution of the Green solution and the excitation function in order to find the solution to the general linear first order differential equation.
 
 The R stats package already contains a function that does the convolution of two functions.
