@@ -1,3 +1,5 @@
+**Category:** simulation, analysis.
+
 This function returns a vector containing the solution to the first order differential equation presented. That is, the convolution of the Green equation and the excitation function.
 # Inputs
 
