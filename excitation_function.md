@@ -5,11 +5,11 @@ The package "seewave" already contains a function that generates a pulse (_pulse
 
 # Inputs
 
-**amplitude-** Is a scalar or a vector indicating the maximum value of the pulse. If it is a scalar, all the pulses will have the same amplitude. If it is a vector, its size must be the number of excitations, Nexc, as each pulse will have the amplitude found in the corresponding position of the amplitude vector.  
+**amplitude-** Is a scalar indicating the maximum value of the pulse. Must be greater than 0 otherwise an error is generated.
 
-**Nexc-** Is a scalar indicating the number of pulses to be generated.
+**Nexc-** Is a scalar indicating the number of pulses to be generated. Must be greater than 0 otherwise an error is generated.
 
-**duration-** Is a scalar or a vector of size Nexc, indicating the duration of the pulse. As for _amplitude_, if it is a scalar, all the pulses will have the same duration. Whereas if it is a vector, its size must be the number of excitations, Nexc.
+**duration-** Is a scalar indicating the duration of the pulse. Must be greater than 0 otherwise an error is generated.
 
 **Npoints-** Is a scalar containing the maximum number of points in which the excitation function will be calculated.
  
@@ -18,9 +18,4 @@ The package "seewave" already contains a function that generates a pulse (_pulse
 # Outputs
 
 Returns a list containing the values of the excitation function ("excitation") and the values of time generated ("excitationtimes").
-Beware that the following condition should apply: 
-
-![equation](http://www.sciweavers.org/upload/Tex2Img_1522829963/render.png)
-
-Being ![equation](http://www.sciweavers.org/upload/Tex2Img_1522829993/render.png) the random time of "silent" of the pulse (in which the signal is 0). Otherwise a warning message will be generated.
 
