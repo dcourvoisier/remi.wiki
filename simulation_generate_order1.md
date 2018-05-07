@@ -17,9 +17,13 @@ Same parameters used as input for the _excitation_function_ function (see _excit
 
 **duration-** Is a scalar indicating the duration of the pulse. Must be greater than 0 otherwise an error is generated.
 
-**Npoints-** Is a scalar containing the maximum number of points in which the excitation function will be calculated.
+**Nf-** Is a scalar containing the maximum number of points in which the excitation function will be calculated.
+
+**tmax-** Is a scalar indicating the time period in which the excitation and the generated signal will be calculated. It can be in seconds or any time unit.
  
 **minspacing-** As pulses are generated randomnly, minspacing is a scalar that indicates minimum spacing between pulses, thus avoiding overlapping of the pulses in time.
+
+**precision-** Is a scalar indicating the number of points that will be used to recreate a pseudo continuous function that will then be sampled. The purpose of this being to increase the precision with which the convolution is made (and thus the estimated signal) by giving a large number of points, more specifically, Nf*precision.
 
 Addition of noise to the signal:
 
@@ -29,4 +33,7 @@ Addition of noise to the signal:
 
 # Outputs
 
-Returns a table containing the individual ID, and for each ID the time values, the signal generated (raw, no noise) the signal with noise and the excitation.
+Returns two table containing the individual ID, and for each ID the time values, the signal with no noise, the signal with noise and the excitation.
+The first table is called rawdata and it contains all of the values calculated to generate a pseudo-continuous function according to Nf and precision introduced (it contains Nf*precision lines).
+
+The second table is called data and it contains the values sampled with constant timme steps (it contains Nf lines).
