@@ -1,11 +1,11 @@
 **Category:** simulation, analysis.
 
-This function returns a vector containing the solution to the first order differential equation presented. That is, the convolution of the Green equation and the excitation function.
+This function returns a vector containing the solution to the first order differential equation presented for a given excitation vector and damping time.
 # Inputs
 
-**dampingTime-** Signal damping coefficient. It indicates the "speed" with which the exponential function decreases. It should be a signed integer (dampingTime>0).
+**dampingTime-** Signal damping time. It is the inverse of gamma in equation (1) and represent the characteristic response time of the solution of the differential equation. 
 
-**inputvec-** Is a vector containing the values of the excitation signal in certain time points.  
+**inputvec-** Is a vector containing the values of the excitation signal.
 
 # Outputs
-Returns a vector containing the convolution of the Green function calculated through the damping time and the excitation vector, evaluated in the points of the excitation vector.
+Returns a vector of same length as inputvec containing the convolution of the Green function for the given the damping time and the excitation vector.
