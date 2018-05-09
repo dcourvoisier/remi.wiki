@@ -1,9 +1,8 @@
 **Category:** analysis
 
-The analysis perform the following multilevel regression:
+The analysis performs the following multilevel regression:
 
-
-
+![Multilevel regression as described by Mongin et al. (2018).](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_estimation.png)
 # Inputs
 
 **UserData-** Is a data frame or data table containing at least two columns: one containing the identifier for each individual and the other one the signal to be analysed. 
