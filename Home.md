@@ -3,6 +3,7 @@ In this wiki you will be able to navigate through the different functions presen
 
 # Introduction
 The interest of the model is to be able to predict trends in real data sets (through its analysis function, see below) that might behave as a solution to equation 
+
  Y'(t) = -gamma*Y(t) + E(t)  (1)
 
 where Y(t) is the data analyzed, Y'(t) is its first derivative, and E(t) is the excitation term creating the dynamics of Y(t). To do so, it performs a multilevel regression on the input data using the first derivative calculated by the GOLD method (ref), and outputs the coefficients of interest that are the excitation coefficient, the damping time τ and the equilibrium value (see analyse function for more detail ** put a link here**). 
