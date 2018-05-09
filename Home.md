@@ -1,5 +1,5 @@
 Welcome to the remi_smmr wiki!
-In this wiki you will be able to navigate through the different functions presented in the file _remi_smmr.R_ and learn about their purpose, inputs and outputs needed. The functions are briefly presented below by hierarchy (from the least important to the most important). More details on each function can be found in the different pages of this wiki, named after the name of the function.
+In this wiki you will be able to navigate through the different functions presented in the file _remi_smmr.R_ and learn about their purpose, inputs and outputs. The functions are briefly presented below by hierarchy (from the least important to the most important). More details on each function can be found in the different pages of this wiki, named after the name of the function.
 
 # Introduction
 The analytical model  implemented in the code presented assumes that the signal to be studied is a solution to the first order linear differential equation with constant coefficients of the form:
