@@ -3,6 +3,17 @@
 The analysis performs the following multilevel regression:
 
 ![Multilevel regression as described by Mongin et al. (2018).](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_estimation.png)
+
+with the index _j_ accounting for the different individuals, _i_ for the time, and ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_errorterm.png)  being the error term. ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_deriv.png) is the derivative calculated on ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_NE.png) points, and _y_ and _E_  are the signal and the excitation averaged on ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_NE.png)  points.
+From this equation, the coefficients provided as outputs of the function are calculated as follows:
+- Damping time: ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_damping_time.png) with ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_damping_rate.png)= ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_damping_rate2.png)
+- Excitation coefficient: ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_exc_coefficient.png). It is the proportionality between the excitation and the maximum value reached by the variable experiencing this excitation.
+- Equilibrium value: ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_eqvalue.png). it is the stable value reached in the absence of excitation.
+
+The estimation is performed using the lmer function from the lme4 package in R. With the above estimated parameters, the estimated signal can be reconstructed for each individual by first performing the convolution of the excitation   with the Green function ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_green_fnc.png), having a damping rate ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_damping_rate.png) equal to the estimated and then offsetting the resulting signal with ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_eqvalue2.png).
+
+For more details, please see Mongin et al.(2018).
+
 # Inputs
 
 **UserData-** Is a data frame or data table containing at least two columns: one containing the identifier for each individual and the other one the signal to be analysed. 
