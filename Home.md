@@ -5,6 +5,8 @@ In this wiki you will be able to navigate through the different functions presen
 The analytical model  implemented in the code presented assumes that the signal to be studied is a solution to the first order linear differential equation with constant coefficients of the form:
  y'(t) = -gamma*y(t) + E(t)  (1)
 
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"><mml:mover accent="true"><mml:mrow><mml:mi mathvariant="normal">Y</mml:mi></mml:mrow><mml:mo>˙</mml:mo></mml:mover><mml:mfenced separators="|"><mml:mrow><mml:mi mathvariant="normal">t</mml:mi></mml:mrow></mml:mfenced><mml:mo>+</mml:mo><mml:mi mathvariant="normal">γ</mml:mi><mml:mi mathvariant="normal">Y</mml:mi><mml:mfenced separators="|"><mml:mrow><mml:mi mathvariant="normal">t</mml:mi></mml:mrow></mml:mfenced><mml:mo>=</mml:mo><mml:mi mathvariant="normal">E</mml:mi><mml:mfenced separators="|"><mml:mrow><mml:mi mathvariant="normal">t</mml:mi></mml:mrow></mml:mfenced></mml:math>
+
 The solution to this equation is:
 
 y(t) = Integral{E(t')G(t-t')dt'} (2)
