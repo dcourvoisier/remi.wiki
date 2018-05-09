@@ -18,6 +18,8 @@ The package "seewave" already contains a function that generates a pulse (_pulse
 # Outputs
 
 Returns a list of two objects:
+
 **excitation-** vector containing the values of the excitation function 
+
 **excitationtimes-** vector of the values of time generated 
 
