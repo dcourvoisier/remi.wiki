@@ -10,7 +10,7 @@ where Y(t) is the data analyzed, Y'(t) is its first derivative and E(t) is the e
 
 The solution of equation 1 for Y(0)=0 can be writen as: 
 
-![](https://raw.githubusercontent.com/dcourvoisier/remi/master/equations/Eq_solution.png)
+![](https://raw.githubusercontent.com/dcourvoisier/remi/master/equations/Eq_solution.png)     (2) 
 
 and can be generated for simulation purposes and as part of the analysis function (estimated signal).
 
