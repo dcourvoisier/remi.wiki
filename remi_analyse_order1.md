@@ -2,7 +2,7 @@
 
 The analysis performs the following multilevel regression:
 
-![Multilevel regression as described by Mongin et al. (2018).](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_estimation.png)
+![Multilevel regression as described by Mongin et al. (2018).](https://raw.githubusercontent.com/dcourvoisier/remi/master/equations/Eq_estimation.png)
 
 with the index _j_ accounting for the different individuals, _i_ for the time, and ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_errorterm.png)  being the error term. ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_deriv.png) is the derivative calculated on ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_NE.png) points, and _y_ and _E_  are the signal and the excitation averaged on ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/Eq_NE.png)  points.
 From this equation, the coefficients provided as outputs of the function are calculated as follows:
