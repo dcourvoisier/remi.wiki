@@ -15,8 +15,9 @@ Y'(t) is its first derivative
 E(t) is the excitation term creating the dynamics of Y(t)
 
 γ is the damping rate, the inverse of which is the damping time. The damping rate indicates the relative variation of the signal with respect to time when the excitation term is 0.
+The damping time is the characteristic response time of the solution to equation (1), and corresponds to the time needed to reach 37% of the maximum value when there is no excitation (or 63% of the maximum value for a constant excitation).
 
-To do so, it performs a multilevel regression on the input data using the first derivative calculated by the Gold method [(Deboeck, 2010)](https://doi.org/10.1080/00273171.2010.498294), and outputs the coefficients of interest that are the excitation coefficient, the damping time τ and the equilibrium value (see the [analysis function](https://github.com/dcourvoisier/remi/wiki/remi_analyse_order1) for more details). 
+The model performs a multilevel regression on the input data using the first derivative calculated by the Gold method [(Deboeck, 2010)](https://doi.org/10.1080/00273171.2010.498294), and outputs the coefficients of interest that are the excitation coefficient, the damping time τ and the equilibrium value (see the [analysis function](https://github.com/dcourvoisier/remi/wiki/remi_analyse_order1) for more details). 
 
 The solution of equation (1) for Y(0)=0 can be writen as: 
 
