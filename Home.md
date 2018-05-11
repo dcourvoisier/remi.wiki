@@ -6,9 +6,19 @@ The interest of the model is to be able to predict trends in real data sets (thr
 
 ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/equations/Eq_general.png)     (1) 
 
-where Y(t) is the data analyzed, Y'(t) is its first derivative and E(t) is the excitation term creating the dynamics of Y(t). To do so, it performs a multilevel regression on the input data using the first derivative calculated by the Gold method [(Deboeck, 2010)](https://doi.org/10.1080/00273171.2010.498294), and outputs the coefficients of interest that are the excitation coefficient, the damping time τ and the equilibrium value (see the [analysis function](https://github.com/dcourvoisier/remi/wiki/remi_analyse_order1) for more details). 
+where:
 
-The solution of equation 1 for Y(0)=0 can be writen as: 
+Y(t) is the data analyzed
+
+Y'(t) is its first derivative 
+
+E(t) is the excitation term creating the dynamics of Y(t)
+
+γ is the damping rate, the inverse of which is the damping time. The damping rate indicates the relative variation of the signal with respect to time when the excitation term is 0.
+
+To do so, it performs a multilevel regression on the input data using the first derivative calculated by the Gold method [(Deboeck, 2010)](https://doi.org/10.1080/00273171.2010.498294), and outputs the coefficients of interest that are the excitation coefficient, the damping time τ and the equilibrium value (see the [analysis function](https://github.com/dcourvoisier/remi/wiki/remi_analyse_order1) for more details). 
+
+The solution of equation (1) for Y(0)=0 can be writen as: 
 
 ![](https://raw.githubusercontent.com/dcourvoisier/remi/master/equations/Eq_solution.png)     (2) 
 
@@ -22,7 +32,7 @@ These functions are used by the simulation functions to generate data but they c
 
 ### Simulation
 These are functions that allow the user to create data that are solution of equation (1). The simulation functions presented in the file are:
-* **remi_generate_order1:** Creates the solution of equation 1 for a given damping time and excitation vector.
+* **remi_generate_order1:** Creates the solution of equation (1) for a given damping time and excitation vector.
 * **simulation_generate_order1:** creates a set of signals solution of equation (1) for a random excitation. Number of points, damping time, intra-individual noise and inter-individual noise can be controlled.
 
 ### Analysis
