@@ -4,7 +4,7 @@ This function performs the convolution between the Green function of the differe
 
 # Inputs
 
-**dampingTime-** Signal damping time. It is the inverse of gamma in equation (1). It represents the characteristic response time of the solution of the differential equation. 
+**dampingTime-** Signal damping time. It is the inverse of γ in equation (1). It represents the characteristic response time of the solution of the differential equation. 
 
 **inputvec-** Is a vector containing the values of the excitation signal.
 
