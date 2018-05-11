@@ -20,7 +20,7 @@ For more details, please see Mongin et al.(2018).
 
 **ID-** Is a STRING containing the NAME of the column of UserData containing the IDENTIFIER of the individual.If this parameter is not entered when calling the function, the function generates an error.
 
-**Input-** Is a STRING containing the NAME of UserData column containing the EXCITATION vector. If this parameter is not entered when calling the function, the excitation is assumed to be constant/non existent. The solution to the differential equation presented is a decreasing exponential in this case, multilevel regression is done but the signal is not generated. 
+**Input-** Is a STRING containing the NAME of UserData column containing the EXCITATION vector. If this parameter is not entered when calling the function, the excitation is assumed to be constant/non existent. In this case, the multilevel regression is done but the excitation coefficient is not calculated nor the estimated signal.
 
 **Time-** Is a STRING containing the NAME of the column of UserData containing the TIME vector. If this parameter is not entered when calling the function, it is assumed that time steps are of 1 unit and the time vector is generated internally in the function.
 
@@ -32,13 +32,24 @@ Parameters for the calculation of derivatives:
 
 # Outputs
 
-Returns for objects:
+Returns four objects:
 
-**data-** A data.frame including the input data (for comparison purposes) and other intermediate calculations used to prepare the variables for the fit, such as the calculation of derivatives, the calculation of rollmeans, behavior signal and finally, the generated estimated signal.
+**data-** A data.frame including the input data (for comparison purposes) and other intermediate calculations used to prepare the variables for the fit, more specifically:
 
-**resultID-** a data.frame including for each individual, listed by his/her ID number, the damping time, the excitation coefficient and the offset resulting from the regression.
+Dampedsignal_rollmean - calculation of the moving average of the signal in _Embedding_ points. 
 
-**resultmean-** a data.frame including the average of the FIXED EFFECTS of the three coefficients mentioned above for all the individiuals. 
+Dampedsignal_derivate1 - calculation of the first derivative of the signal according to the GOLD method in _Embedding_ points. 
+
+timecol_derivate - calculation of the moving average of the time vector in _Embedding_ points.
+
+excitation_rollmean - calculation of the moving average of the excitation vector in _Embedding_ points. 
+
+Dampedsignal_estimated - estimated signal calculated as the convolution of the Green function and the excitation vector with an added offset (see above).
+
+
+**resultID-** a data.frame including for each individual, listed by his/her ID number, the damping time, the excitation coefficient and the equilibrium value (see variables presented above).
+
+**resultmean-** a data.frame including the average of the fixed effects of the three coefficients mentioned above for all the individiuals. 
 
 **regression-** a list containing the summary of the multilevel regression and the random coefficients of the regression.
 
