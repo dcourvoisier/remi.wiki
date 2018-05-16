@@ -27,8 +27,8 @@ and can be generated for simulation purposes and as part of the analysis functio
 
 According to this, in the file there are three types of functions:
 ### Auxiliary functions
-These functions are used by the simulation functions to generate data but they can also be used independently. They are for the most part of them, functions that carry out some mathematical operation with data. The auxiliary functions presented in the file are:
-* **excitation_function:** generates a random succession of squared pulses for a given number of points, number of pulses, amplitude and duration (used for simulation puroses only).
+These functions are used by the simulation and/or analysis functions but they can also be used independently. They are for the most part of them, functions that carry out some mathematical operation with data. The auxiliary functions presented in the file are:
+* **excitation_function:** generates a random succession of squared pulses for a given number of points, number of pulses, amplitude and duration (used for simulation purposes only).
 * **calculate_gold:** calculates the derivative of a group of data points by using the Gold method [(Deboeck, 2010)](https://doi.org/10.1080/00273171.2010.498294)
 
 ### Simulation
