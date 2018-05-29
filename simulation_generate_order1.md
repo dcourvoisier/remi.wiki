@@ -1,8 +1,8 @@
 **Category:** simulation
 
-This function generates signals with intra and inter noise for several individuals.
+This function generates sampled solutions of the differential equation for a set of individuals and a random excitation, including intra and inter noise for several individuals.
 
-In order to do this, the function generates a pseudocontinuous signal per individual that is a solution to equation (1). This is to increase the precision with which the convolution is calculated. The number of points of this signal are calculated with the inputs "precision" and "Nf". From this expanded signal, the function samples points with a constant time step in order to have the number of points indicated in Nf.
+In order to do this, the function generates a pseudocontinuous signal per individual that is a solution to equation (1). The number of points of this signal is calculated with the inputs "precision" and "Nf". From this expanded signal, the function samples points with a constant time step in order to have the number of points indicated in Nf.
 These operations are repeated as many times as the value set in the input "Nindividuals".
 Once the signal is sampled, intra and internoise with normal distributions are added.
 
