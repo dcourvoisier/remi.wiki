@@ -1,6 +1,8 @@
 **Category:** simulation
 
-This function generates a random sequence of squared pulses with a certain amplitude, duration, and minimum spacing.
+This function generates two vector: 
+* a random sequence of squared pulses with a certain amplitude, duration, and minimum spacing.
+* a time vector
 The package "seewave" already contains a function that generates a pulse (_pulsew_ function). The enhancement of this function, regarding _pulsew_ is that it is possible to generate pulses of different duration and amplitude, and not just unitary (amplitude=1).
 
 # Inputs
@@ -16,8 +18,6 @@ The package "seewave" already contains a function that generates a pulse (_pulse
 **tmax-** is a signed integer indicating the maximum time range of the excitation in time units. The time vector generated will go from 0 to tmax.
  
 **minspacing-** as pulses are generated randomnly, minspacing is a signed integer that indicates minimum spacing between pulses, thus avoiding overlapping of the pulses in time. It can be 0 indicating that pulses can follow one another.
-
-**precision-** is a signed integer indicating the number of intermediate points that will be considered for the generation of the excitation signal (that will be Nf*precision). It must be greater than 1.
 
 # Outputs
 
