@@ -1,8 +1,9 @@
 **Category:** simulation
 
-This function generates two vector: 
+This function generates a list or data frame of two vectors: 
 * a random sequence of squared pulses with a certain amplitude, duration, and minimum spacing.
-* a time vector
+* a time vector.
+
 The package "seewave" already contains a function that generates a pulse (_pulsew_ function). The enhancement of this function, regarding _pulsew_ is that it is possible to generate pulses of different duration and amplitude, and not just unitary (amplitude=1).
 
 # Inputs
@@ -11,13 +12,13 @@ The package "seewave" already contains a function that generates a pulse (_pulse
 
 **Nexc-** is a signed integer indicating the number of pulses to be generated. It must be greater than 0, otherwise an error is generated.
 
-**duration-** is a signed integer or vector of signed integers indicating the duration of the pulse in time units. It must be greater than 0, otherwise an error is generated. As for the amplitude, it should also have as many elements as the number of pulses (Nexc). If this is not the case and the elements are less than the number of pulses, the amplitude vector will be "recycled" and the elements from it will be repeated until all the pulses are covered.A warning will also be generated. 
+**duration-** is a signed integer or vector of signed integers indicating the duration of the pulse in time units. It must be greater than 0, otherwise an error is generated. As for the amplitude, it should also have as many elements as the number of pulses (Nexc). If this is not the case and the elements are less than the number of pulses, the amplitude vector will be "recycled" and the elements from it will be repeated until all the pulses are covered. A warning will also be generated. It has the same units as tmax.
 
-**Nf-** is a signed integer indicating the number of points of the output vector.
+**deltat-** is a signed decimal number indicating the time step in the time vector. It has the same units as tmax.
 
-**tmax-** is a signed integer indicating the maximum time range of the excitation in time units. The time vector generated will go from 0 to tmax.
+**tmax-** is a signed integer indicating the maximum time range of the excitation in time units. The time vector generated will go from 0 to tmax with increments of deltat.
  
-**minspacing-** as pulses are generated randomnly, minspacing is a signed integer that indicates minimum spacing between pulses, thus avoiding overlapping of the pulses in time. It can be 0 indicating that pulses can follow one another.
+**minspacing-** as pulses are generated randomnly, minspacing is a signed integer that indicates minimum spacing between pulses, thus avoiding overlapping of the pulses in time. It can be 0 indicating that pulses can follow one another. It has the same units as tmax.
 
 # Outputs
 
@@ -25,5 +26,5 @@ Returns a list of two objects:
 
 **E-** vector containing the values of the excitation function generated. 
 
-**t-** vector containing the values of time generated 
+**t-** vector containing the values of time generated. 
 
