@@ -18,9 +18,9 @@ Same parameters used as input for the excitation function (see [excitation_funct
 
 **Nexc-** is a signed integer indicating the number of pulses to be generated. It must be greater than 0, otherwise an error is generated.
 
-**duration-** is a signed integer or vector of signed integers indicating the duration of the pulse in time units. It must be greater than 0, otherwise an error is generated. As for the amplitude, it should also have as many elements as the number of pulses (Nexc). If this is not the case and the elements are less than the number of pulses, the amplitude vector will be "recycled" and the elements from it will be repeated until all the pulses are covered.A warning will also be generated. It has the same units as tmax.
+**duration-** is a signed integer or vector of signed integers indicating the duration of the pulse in time units. It must be greater than 0, otherwise an error is generated. As for the amplitude, it should also have as many elements as the number of pulses (Nexc). If this is not the case and the elements are less than the number of pulses, the amplitude vector will be "recycled" and the elements from it will be repeated until all the pulses are covered. A warning will also be generated. It has the same units as tmax.
 
-**deltatf-** is the time steps. It has the same uits as tmax.
+**deltatf-** is the time steps. It has the same units as tmax.
 
 **tmax-** is a signed integer indicating the maximum time range of the excitation in time units. The time vector generated will go from 0 to tmax.
  
