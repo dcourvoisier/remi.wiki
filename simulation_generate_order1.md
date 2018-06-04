@@ -2,7 +2,7 @@
 
 This function generates sampled solutions of the differential equation for a set of individuals and a random excitation, including intra and inter noise for several individuals.
 
-In order to do this, the function generates a pseudocontinuous signal per individual that is a solution to equation (1). The number of points of this signal is calculated with the inputs "precision" and "Nf". From this expanded signal, the function samples points with a constant time step in order to have the number of points indicated in Nf.
+In order to do this, the function generates a pseudo-continuous signal per individual that is a solution to equation (1). From this expanded signal, the function samples points with a constant time step given by deltatf.
 These operations are repeated as many times as the value set in the input "Nindividuals".
 Once the signal is sampled, intra and internoise with normal distributions are added.
 
@@ -18,16 +18,13 @@ Same parameters used as input for the excitation function (see [excitation_funct
 
 **Nexc-** is a signed integer indicating the number of pulses to be generated. It must be greater than 0, otherwise an error is generated.
 
-**duration-** is a signed integer or vector of signed integers indicating the duration of the pulse in time units. It must be greater than 0, otherwise an error is generated. As for the amplitude, it should also have as many elements as the number of pulses (Nexc). If this is not the case and the elements are less than the number of pulses, the amplitude vector will be "recycled" and the elements from it will be repeated until all the pulses are covered.A warning will also be generated. 
+**duration-** is a signed integer or vector of signed integers indicating the duration of the pulse in time units. It must be greater than 0, otherwise an error is generated. As for the amplitude, it should also have as many elements as the number of pulses (Nexc). If this is not the case and the elements are less than the number of pulses, the amplitude vector will be "recycled" and the elements from it will be repeated until all the pulses are covered.A warning will also be generated. It has the same units as tmax.
 
-**Nf-** is a signed integer indicating the number of points of the output vector.
+**deltatf-** is the time steps. It has the same uits as tmax.
 
 **tmax-** is a signed integer indicating the maximum time range of the excitation in time units. The time vector generated will go from 0 to tmax.
  
-**minspacing-** as pulses are generated randomnly, minspacing is a signed integer that indicates minimum spacing between pulses, thus avoiding overlapping of the pulses in time. It can be 0 indicating that pulses can follow one another.
-
-**precision-** is a signed integer indicating the number of intermediate points that will be considered for the generation of the excitation signal (that will be Nf*precision). It must be greater than 1.
-
+**minspacing-** as pulses are generated randomnly, minspacing is a signed integer that indicates minimum spacing between pulses, thus avoiding overlapping of the pulses in time. It can be 0 indicating that pulses can follow one another. It has the same units as tmax.
 
 Addition of noise to the signal:
 
@@ -50,6 +47,6 @@ Returns a list of two tables containing the following columns:
 **Dampedsignal -** signal with intra noise added
 
 
-The first table is called _rawdata_ and it contains all of the values calculated to generate a pseudo-continuous function according to Nf and precision introduced (it contains Nf*precision lines).
+The first table is called _rawdata_ and it contains all of the values calculated to generate a pseudo-continuous function.
 
-The second table is called _data_ and it contains the values sampled from the first table with constant time steps (it contains Nf lines).
+The second table is called _data_ and it contains the values sampled from the first table with constant time steps given by deltatf.
